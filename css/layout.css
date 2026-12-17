@@ -7,12 +7,7 @@ body {
 
 .app-shell {
   min-height: 100vh;
-  background: linear-gradient(
-    180deg,
-    #ffffff 0%,
-    var(--page-bg) 28%,
-    var(--page-bg) 100%
-  );
+  background: linear-gradient(180deg, #ffffff 0%, var(--page-bg) 28%, var(--page-bg) 100%);
 }
 
 .page-shell {
@@ -27,9 +22,5 @@ body {
   gap: 18px;
 }
 
-.panel-full {
-  grid-column: span 12;
-}
-.panel-half {
-  grid-column: span 6;
-}
+.panel-full { grid-column: span 12; }
+.panel-half { grid-column: span 6; }
